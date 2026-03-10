@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Student Record Interface using HTML CSS JavaScript and DSA">
+<title>Student Record Interface</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Student Record Manager</h1>
+<p>Interactive Web Application Demonstrating DSA Concepts</p>
+</header>
+
+<main class="container">
+
+<section class="form-section">
+
+<h2>Add Student</h2>
+
+<input type="text" id="name" placeholder="Student Name">
+<input type="number" id="roll" placeholder="Roll Number">
+<input type="number" id="marks" placeholder="Marks">
+
+<button id="addBtn">Add Student</button>
+<button id="sortBtn">Sort By Marks</button>
+
+</section>
+
+<section class="search-section">
+
+<h2>Search Student</h2>
+
+<input type="number" id="searchRoll" placeholder="Enter Roll Number">
+<button id="searchBtn">Search</button>
+
+<input type="text" id="liveSearch" placeholder="Live Search by Name">
+
+</section>
+
+<section>
+
+<h2>Student Records</h2>
+
+<table id="studentTable">
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Roll</th>
+<th>Marks</th>
+<th>Performance</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+</section>
+
+<section class="api-section">
+
+<h2>Motivation Quote (API Example)</h2>
+<p id="quote">Click button to load quote</p>
+<button id="quoteBtn">Load Quote</button>
+
+</section>
+
+</main>
+
+<footer>
+<p>Web Development Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
