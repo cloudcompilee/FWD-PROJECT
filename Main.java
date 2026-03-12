@@ -1,28 +1,37 @@
+//Package in Java topic//
 package DSA;
+// Topic: Java Library Import //
 import java.util.*;
 
+//Topic: Class and Object (Object-Oriented Programming) //
 class Student {
 
+// Topic: Variables / Attributes //
     int roll;
     String name;
     int marks;
 
+// Topic: Constructor //   
     Student(int roll, String name, int marks) {
+
+        // Topic: this Keyword //
         this.roll = roll;
         this.name = name;
         this.marks = marks;
     }
-
+// Topic: Method / Function //
     void display() {
+        // Topic: Output in Java //
         System.out.println(roll + "\t" + name + "\t" + marks);
     }
 }
-
+// Topic: Main Class //
 public class Main {
-
+// Object Creation (Scanner) //
     static Scanner sc = new Scanner(System.in);
+    /// Topic : ArrayList //
     static ArrayList<Student> students = new ArrayList<>();
-
+// Topic: Static Methods //
     static void addStudent() {
 
         System.out.print("Enter Roll: ");
@@ -40,7 +49,7 @@ public class Main {
     }
 
     static void displayStudents() {
-
+// 16. Conditional Statement //
         if (students.isEmpty()) {
             System.out.println("No student records.");
             return;
@@ -78,7 +87,7 @@ public class Main {
             int choice = sc.nextInt();
 
             switch (choice) {
-
+// Case Statements //
                 case 1:
                     addStudent();
                     break;
@@ -99,4 +108,5 @@ public class Main {
             }
         }
     }
+
 }
